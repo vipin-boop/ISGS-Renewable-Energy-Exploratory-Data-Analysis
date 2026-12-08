@@ -37,9 +37,10 @@ An end-to-end data analytics project examining India's renewable energy generati
 
 | File | Description |
 |---|---|
-| `ISGS_Renewable_Energy_Analysis.ipynb` | Complete data preprocessing, EDA, visualizations, and insights |
-| `interstate-generating-stationisgs-renewable-energy-generation.csv` | Original renewable energy dataset |
-| `README.md` | Project overview and documentation |
+| [ISGS_Renewable_Energy_Analysis.ipynb](./ISGS_Renewable_Energy_Analysis.ipynb) | Complete data preprocessing, EDA, visualizations, and insights |
+| [Renewable Energy Dataset](./interstate-generating-stationisgs-renewable-energy-generation.csv) | Original ISGS renewable energy generation dataset |
+| [SRS_ISGS_2026.pdf](./SRS_ISGS_2026.pdf) | Project objectives, scope, requirements, and specifications |
+| [README.md](./README.md) | Project overview and documentation |
 
 ## Getting Started
 
