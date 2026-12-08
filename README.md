@@ -37,8 +37,9 @@ An end-to-end data analytics project examining India's renewable energy generati
 
 | File | Description |
 |---|---|
-| `ISGS_Renewable_Energy_Analysis.ipynb` | Complete data analysis and visualization |
-| `README.md` | Project documentation |
+| `ISGS_Renewable_Energy_Analysis.ipynb` | Complete data preprocessing, EDA, visualizations, and insights |
+| `interstate-generating-stationisgs-renewable-energy-generation.csv` | Original renewable energy dataset |
+| `README.md` | Project overview and documentation |
 
 ## Getting Started
 
@@ -49,8 +50,9 @@ An end-to-end data analytics project examining India's renewable energy generati
    pip install pandas numpy matplotlib seaborn plotly jupyter
    ```
 
-3. Download the dataset from India Data Portal and update the dataset path if necessary.
-4. Open the Jupyter Notebook and run all cells sequentially.
+3. Ensure the CSV dataset and Jupyter Notebook are in the same directory.
+4. Open `ISGS_Renewable_Energy_Analysis.ipynb` in Jupyter Notebook or Google Colab.
+5. Run all cells sequentially to reproduce the analysis and visualizations.
 
 ---
 
